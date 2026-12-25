@@ -1,9 +1,11 @@
 @import "tailwindcss";
 
 @theme {
-  --theme-ivory: #FCFAF4;
-  --theme-sage: #8EA789;
-  --theme-forest: #144833;
-  --theme-charcoal: #222C25;
+  --color-ivory: #FCFAF4;
+  --color-sage: #8EA789;
+  --color-forest: #144833;
+  --color-charcoal: #222C25;
+  
+  --color-sidebar-bg: #F2F5EA;
 }
 

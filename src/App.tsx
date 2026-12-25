@@ -8,9 +8,9 @@ function App() {
 
   return (
     <>
-      <nav>
+      <div>
         <Sidebar />
-      </nav>
+      </div>
       {/* https://reactrouter.com/start/declarative/routing */}
       <Routes>
         <Route path="/" element={<Home />} />

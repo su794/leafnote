@@ -2,11 +2,11 @@ import { Link } from "react-router";
 
 export default function Sidebar() {
     return (
-        <>
+        <div className="bg-sidebar-bg">
             <p>Sidebar</p>
-            <div>
+            <nav>
                 <Link to="/">Home</Link> | <Link to="/about">About</Link>
-            </div>
-        </>
+            </nav>
+        </div>
     )
 }
