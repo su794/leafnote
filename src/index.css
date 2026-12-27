@@ -1,0 +1,12 @@
+:root {
+  --font-sans: 'Noto Sans KR', -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-serif: 'Noto Serif KR', Georgia, serif;
+}
+
+body {
+  font-family: var(--font-sans);
+}
+
+.font-serif, h1, h2, h3 {
+  font-family: var(--font-serif);
+}
