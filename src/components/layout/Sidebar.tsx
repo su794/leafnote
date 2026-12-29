@@ -1,4 +1,4 @@
-import { Link } from "react-router";
+import { NavLink } from "react-router";
 import { FiBookOpen } from "react-icons/fi";
 import { LuLeaf } from "react-icons/lu";
 import { LuCopyright } from "react-icons/lu";
@@ -36,59 +36,59 @@ export default function Sidebar() {
                 <div>
                     <p>DISCOVER</p>
                     <nav>
-                        <Link to="/">
+                        <NavLink to="/">
                             <div>
                                 <CiHome />
                             </div>
                             <p>
                                 Home
                             </p>
-                        </Link>
-                        <Link to="/search">
+                        </NavLink>
+                        <NavLink to="/search">
                             <div>
                                 <CiSearch />
                             </div>
                             <p>
                                 Book search
                             </p>
-                        </Link>
+                        </NavLink>
                     </nav>
                 </div>
                 <div>
                     <p>MY READING</p>
                     <nav>
-                        <Link to="/search">
+                        <NavLink to="/my-library">
                             <div>
                                 <LuLibrary />
                             </div>
                             <p>
                                 My Library
                             </p>
-                        </Link>
-                        <Link to="/search">
+                        </NavLink>
+                        <NavLink to="/reading-journal">
                             <div>
                                 <LuNotebookPen />
                             </div>
                             <p>
                                 Reading Journal
                             </p>
-                        </Link>
-                        <Link to="/search">
+                        </NavLink>
+                        <NavLink to="/reading-stats">
                             <div>
                                 <LuChartNoAxesCombined />
                             </div>
                             <p>
                                 Reading stats
                             </p>
-                        </Link>
-                        <Link to="/search">
+                        </NavLink>
+                        <NavLink to="/for-you">
                             <div>
                                 <LuSparkles />
                             </div>
                             <p>
                                 For you
                             </p>
-                        </Link>
+                        </NavLink>
                     </nav>
                 </div>
             </div>

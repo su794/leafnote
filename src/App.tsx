@@ -1,22 +1,24 @@
 import './App.css'
-import Sidebar from './components/Sidebar'
-import Home from './components/Home'
 import { Route, Routes } from 'react-router'
-import About from './components/About'
+import AppLayout from './components/layout/AppLayout'
+import HomePage from './pages/Homepage'
+import SearchPage from './pages/SearchPage'
+import BookDetailPage from './pages/BookDetailPage'
+import LibraryPage from './pages/LibraryPage'
+import NotFoundPage from './pages/NotFoundPage'
 
 function App() {
 
   return (
-    <>
-      <div>
-        <Sidebar />
-      </div>
-      {/* https://reactrouter.com/start/declarative/routing */}
-      <Routes>
-        <Route path="/" element={<Home />} />
-        <Route path="/about" element={<About />} />
-      </Routes>
-    </>
+    <Routes>
+      <Route element={<AppLayout />}>
+        <Route path="/" element={<HomePage />} />
+        <Route path="/search" element={<SearchPage />} />
+        <Route path="/book/:id" element={<BookDetailPage />} />
+        <Route path="/my-library" element={<LibraryPage />} />
+        <Route path="*" element={<NotFoundPage />} />
+      </Route>
+    </Routes>
   )
 }
 
