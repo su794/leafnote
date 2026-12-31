@@ -1,7 +1,7 @@
 import './App.css'
 import { Route, Routes } from 'react-router'
 import AppLayout from './components/layout/AppLayout'
-import HomePage from './pages/Homepage'
+import HomePage from './pages/HomePage'
 import SearchPage from './pages/SearchPage'
 import BookDetailPage from './pages/BookDetailPage'
 import LibraryPage from './pages/LibraryPage'
