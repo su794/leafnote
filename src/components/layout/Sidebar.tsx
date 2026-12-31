@@ -9,9 +9,15 @@ import { LuNotebookPen } from "react-icons/lu";
 import { LuChartNoAxesCombined } from "react-icons/lu";
 import { LuSparkles } from "react-icons/lu";
 
+
+// Todo
+// toggle sidebar-open class when closing/opening the sidebar
+// calculate the top value
+// from 1200px screen width, always display the sidebar
+
 export default function Sidebar() {
     return (
-        <div className="bg-sidebar-bg">
+        <div className="sidebar bg-sidebar-bg">
             <header>
                 <a>
                     <div>

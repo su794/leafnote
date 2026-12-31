@@ -7,5 +7,17 @@
   --color-charcoal: #222C25;
   
   --color-sidebar-bg: #F2F5EA;
+  
+  --color-theme-border: #DFE1D8;
 }
 
+.sidebar {
+  width: 236px;
+  box-shadow: var(--hero-shadow);
+  padding-top: 28px;
+  transition: transform .2s;
+  position: fixed;
+  top: 63px;
+  transform: translate(-100%);
+  z-index: 20;
+}
